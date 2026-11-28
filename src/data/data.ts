@@ -1,10 +1,10 @@
-interface SideBarNav {
+export interface SideBarNavItem {
   number: number;
   title: string;
   description: string;
 }
 
-export const sideBarNav: SideBarNav[] = [
+export const sideBarNav: SideBarNavItem[] = [
   {
     number: 1,
     title: "YOUR INFO",

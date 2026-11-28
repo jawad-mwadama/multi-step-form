@@ -10,7 +10,7 @@ export default function SideBar({ currentNav }: SideBarProps) {
   return (
     <aside className="relative">
       <img src={desktopSidebarimg} alt="sidebarimg" />
-      <nav className="absolute top-0 flex flex-col gap-8 p-4">
+      <nav className="absolute top-0 flex flex-col gap-8 p-6">
         {sideBarNav.map((navItem) => (
           <SideBarNavItems
             key={navItem.number}

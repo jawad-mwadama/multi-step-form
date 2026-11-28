@@ -1,3 +1,9 @@
+import PersonalInfo from "../../features/multiStepForm/steps/PersonalInfo";
+
 export default function FileLayout() {
-  return <div>FileLayout</div>;
+  return (
+    <div>
+      <PersonalInfo />
+    </div>
+  );
 }
