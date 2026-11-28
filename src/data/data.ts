@@ -1,4 +1,10 @@
-export const steps = [
+interface SideBarNav {
+  number: number;
+  title: string;
+  description: string;
+}
+
+export const sideBarNav: SideBarNav[] = [
   {
     number: 1,
     title: "YOUR INFO",

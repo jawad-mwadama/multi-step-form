@@ -1,9 +1,24 @@
+import { sideBarNav } from "../../data/data";
 import desktopSidebarimg from "../../assets/images/bg-sidebar-desktop.svg";
+import SideBarNavItems from "./SideBarNavItems";
 
-export default function SideBar() {
+interface SideBarProps {
+  currentNav: number;
+}
+
+export default function SideBar({ currentNav }: SideBarProps) {
   return (
-    <div>
+    <aside className="relative">
       <img src={desktopSidebarimg} alt="sidebarimg" />
-    </div>
+      <nav className="absolute top-0 flex flex-col gap-8 p-4">
+        {sideBarNav.map((navItem) => (
+          <SideBarNavItems
+            key={navItem.number}
+            navItem={navItem}
+            currentNav={currentNav}
+          />
+        ))}
+      </nav>
+    </aside>
   );
 }
