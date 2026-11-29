@@ -2,7 +2,7 @@ import Button from "../../../components/ui/Button";
 
 export default function PersonalInfo() {
   return (
-    <div className="mx-auto flex flex-col justify-between p-4">
+    <section className="mx-auto flex flex-col justify-between p-4">
       <div className="mt-3">
         <h3 className="py-3 text-start text-3xl font-bold tracking-wide text-blue-950">
           Personal info
@@ -46,6 +46,6 @@ export default function PersonalInfo() {
       </div>
 
       <Button />
-    </div>
+    </section>
   );
 }
