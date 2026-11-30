@@ -1,4 +1,4 @@
-//import PersonalInfo from "../../features/multiStepForm/steps/PersonalInfo";
+// import PersonalInfo from "../../components/form/steps/PersonalInfo";
 
 import SelectPlan from "../form/steps/SelectPlan";
 
