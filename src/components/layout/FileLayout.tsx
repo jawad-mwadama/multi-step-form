@@ -1,6 +1,6 @@
 //import PersonalInfo from "../../features/multiStepForm/steps/PersonalInfo";
 
-import SelectPlan from "../../features/multiStepForm/steps/SelectPlan";
+import SelectPlan from "../form/steps/SelectPlan";
 
 export default function FileLayout() {
   return (
