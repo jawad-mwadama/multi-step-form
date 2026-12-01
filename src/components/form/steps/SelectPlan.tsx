@@ -1,3 +1,5 @@
+import Button from "../../ui/Button";
+
 export default function SelectPlan() {
   return (
     <section className="mx-auto flex flex-col justify-between p-4">
@@ -8,6 +10,7 @@ export default function SelectPlan() {
         <span className="text-md py-4 text-gray-500">
           You have the option for monthly or yearly billing
         </span>
+        <Button />
       </div>
     </section>
   );
