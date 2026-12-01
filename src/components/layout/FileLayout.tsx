@@ -4,7 +4,7 @@ import PersonalInfo from "../../components/form/steps/PersonalInfo";
 
 export default function FileLayout() {
   return (
-    <div className="flex w-md justify-center border border-red-300">
+    <div className="flex h-full w-md justify-center border border-red-300">
       <PersonalInfo />
       {/* <SelectPlan /> */}
     </div>
