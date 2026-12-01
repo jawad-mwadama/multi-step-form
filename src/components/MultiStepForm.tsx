@@ -1,6 +1,5 @@
 import { Outlet } from "react-router";
-// import FileLayout from "../components/layout/FileLayout";
-import SideBar from "../components/layout/SideBar";
+import SideBar from "./SidebarLayout/SideBar";
 
 export default function MultiStepForm() {
   return (
