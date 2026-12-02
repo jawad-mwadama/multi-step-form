@@ -1,7 +1,17 @@
+import arcadeIcon from "../assets/images/icon-arcade.svg";
+import advancedIcon from "../assets/images/icon-advanced.svg";
+import proIcon from "../assets/images/icon-pro.svg";
 export interface SideBarNavItem {
   number: number;
   title: string;
   description: string;
+}
+
+export interface Card {
+  id: number;
+  img: string;
+  title: string;
+  number: number;
 }
 
 export const sideBarNav: SideBarNavItem[] = [
@@ -24,5 +34,26 @@ export const sideBarNav: SideBarNavItem[] = [
     number: 4,
     title: "SUMMARY",
     description: "SUMMARY",
+  },
+];
+
+export const cards = [
+  {
+    id: 1,
+    img: arcadeIcon,
+    title: "Arcade",
+    price: 9,
+  },
+  {
+    id: 2,
+    img: advancedIcon,
+    title: "Arcade",
+    price: 9,
+  },
+  {
+    id: 3,
+    img: proIcon,
+    title: "Arcade",
+    price: 9,
   },
 ];
