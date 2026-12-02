@@ -7,7 +7,7 @@ export interface SideBarNavItem {
   description: string;
 }
 
-export interface Card {
+export interface CardItems {
   id: number;
   img: string;
   title: string;

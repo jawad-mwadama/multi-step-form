@@ -1,4 +1,5 @@
 import Button from "../../ui/Button";
+import SelectCards from "../../ui/SelectCards";
 
 export default function SelectPlan() {
   return (
@@ -10,6 +11,8 @@ export default function SelectPlan() {
         <span className="text-md py-4 text-gray-500">
           You have the option for monthly or yearly billing
         </span>
+
+        <SelectCards />
       </div>
       <Button />
     </section>
