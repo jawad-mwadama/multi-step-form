@@ -1,5 +1,6 @@
 import Button from "../../ui/Button";
 import SelectCards from "../../ui/SelectCards";
+import { cards } from "../../../data/data";
 
 export default function SelectPlan() {
   return (
@@ -12,7 +13,7 @@ export default function SelectPlan() {
           You have the option for monthly or yearly billing
         </span>
 
-        <SelectCards />
+        <SelectCards cardItems={cards} />
       </div>
       <Button />
     </section>

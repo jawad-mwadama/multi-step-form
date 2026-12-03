@@ -11,7 +11,7 @@ export interface CardItems {
   id: number;
   img: string;
   title: string;
-  number: number;
+  price: number;
 }
 
 export const sideBarNav: SideBarNavItem[] = [
@@ -37,7 +37,7 @@ export const sideBarNav: SideBarNavItem[] = [
   },
 ];
 
-export const cards = [
+export const cards: CardItems[] = [
   {
     id: 1,
     img: arcadeIcon,
