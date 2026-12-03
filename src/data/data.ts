@@ -47,13 +47,13 @@ export const cards: CardItems[] = [
   {
     id: 2,
     img: advancedIcon,
-    title: "Arcade",
+    title: "Advanced",
     price: 9,
   },
   {
     id: 3,
     img: proIcon,
-    title: "Arcade",
+    title: "Pro",
     price: 9,
   },
 ];
