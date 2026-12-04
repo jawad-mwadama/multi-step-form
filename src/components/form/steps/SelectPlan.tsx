@@ -1,4 +1,5 @@
 import Button from "../../ui/Button";
+import Toggle from "../../ui/Toggle";
 import SelectCards from "../../ui/SelectCards";
 import { cards } from "../../../data/data";
 
@@ -14,6 +15,8 @@ export default function SelectPlan() {
         </span>
 
         <SelectCards cardItems={cards} />
+
+        <Toggle />
       </div>
       <Button />
     </section>

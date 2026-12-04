@@ -6,7 +6,7 @@ interface SelectCardProps {
 
 function SelectCards({ cardItems }: SelectCardProps) {
   return (
-    <div className="grid grid-cols-1 gap-3 py-4 md:grid-cols-3 md:gap-4">
+    <div className="mt-4 grid grid-cols-1 gap-3 py-4 md:grid-cols-3 md:gap-4">
       {cardItems.map((card) => {
         return (
           <button
