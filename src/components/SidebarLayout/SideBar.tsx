@@ -1,7 +1,7 @@
-import { sideBarNav } from "../../data/data";
 import desktopSidebarimg from "../../assets/images/bg-sidebar-desktop.svg";
-import mobileSidebarimg from "../../assets/images/bg-sidebar-mobile.svg";
+import mobileSidebarimg from "../../assets/images/bg-sidebar-desktop.svg";
 import SideBarNavItems from "./SideBarNavItems";
+import { formSteps } from "../../data/formSteps";
 
 export default function SideBar() {
   return (
@@ -14,11 +14,19 @@ export default function SideBar() {
           className="w-full"
           srcSet={mobileSidebarimg}
         />
-        <img src={mobileSidebarimg} alt="sidebarimg" />
+        <img
+          src={mobileSidebarimg}
+          className="h-full w-full object-cover"
+          alt="sidebarimg"
+        />
       </picture>
-      <nav className="absolute top-0 flex content-center gap-8 p-6 sm:flex-col">
-        {sideBarNav.map((navItem) => (
-          <SideBarNavItems key={navItem.number} navItem={navItem} />
+
+      <nav
+        aria-label="Form progress"
+        className="absolute top-0 flex flex-col gap-8 p-6"
+      >
+        {formSteps.map((step) => (
+          <SideBarNavItems key={step.number} navItem={step} />
         ))}
       </nav>
     </aside>

@@ -2,47 +2,74 @@ import Button from "../../ui/Button";
 
 export default function PersonalInfo() {
   return (
-    <section className="mx-auto flex h-full flex-col justify-between p-4">
+    <section className="mx-auto flex h-full w-full max-w-lg flex-col justify-between p-4">
       <div>
-        <h3 className="py-3 text-start text-3xl font-bold tracking-wide text-blue-950">
+        <h1 className="py-3 text-3xl font-bold tracking-wide text-blue-950">
           Personal info
-        </h3>
-        <span className="text-md py-4 text-gray-500">
-          Please provide your name,email address and phone number
-        </span>
+        </h1>
 
-        {/* inputs */}
-        <div className="flex flex-col gap-y-4 py-3">
-          <form>
-            <label>Name</label>
+        <p className="py-4 text-gray-500">
+          Please provide your name, email address and phone number.
+        </p>
+
+        <form className="flex flex-col gap-4 py-3">
+          <div>
+            <label
+              htmlFor="name"
+              className="block text-sm font-medium text-blue-950"
+            >
+              Name
+            </label>
+
             <input
+              id="name"
+              name="name"
               type="text"
               required
+              autoComplete="name"
               placeholder="Vanessa Mint"
-              className="mt-2 w-full rounded-md p-2 outline-1 -outline-offset-1 outline-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-Blue-950"
+              className="mt-2 w-full rounded-md border border-gray-300 p-3 outline-none focus:border-blue-950"
             />
-          </form>
+          </div>
 
-          <form>
-            <label>Email</label>
+          <div>
+            <label
+              htmlFor="email"
+              className="block text-sm font-medium text-blue-950"
+            >
+              Email Address
+            </label>
+
             <input
+              id="email"
+              name="email"
               type="email"
+              required
+              autoComplete="email"
               placeholder="you@example.com"
-              required
-              className="mt-2 w-full rounded-md p-2 outline-1 -outline-offset-1 outline-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-blue-950"
+              className="mt-2 w-full rounded-md border border-gray-300 p-3 outline-none focus:border-blue-950"
             />
-          </form>
+          </div>
 
-          <form>
-            <label>Phone Number</label>
+          <div>
+            <label
+              htmlFor="phone"
+              className="block text-sm font-medium text-blue-950"
+            >
+              Phone Number
+            </label>
+
             <input
+              id="phone"
+              name="phone"
               type="tel"
-              placeholder="+974 *** ****"
               required
-              className="mt-2 w-full rounded-md p-2 outline-1 -outline-offset-1 outline-gray-500 focus:outline-2 focus:-outline-offset-2 focus:outline-blue-950"
+              autoComplete="tel"
+              placeholder="+974 *** ****"
+              className="mt-2 w-full rounded-md border border-gray-300 p-3 outline-none focus:border-blue-950"
             />
-          </form>
-        </div>
+          </div>
+        </form>
       </div>
 
       <Button />

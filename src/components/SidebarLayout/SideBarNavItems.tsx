@@ -1,24 +1,34 @@
-import type { SideBarNavItem } from "../../data/data";
+import { NavLink } from "react-router";
+import type { formSteps } from "../../data/formSteps";
+
+type Step = (typeof formSteps)[number];
 
 interface SideBarNavItemsProps {
-  navItem: SideBarNavItem;
+  navItem: Step;
 }
 
 export default function SideBarNavItems({ navItem }: SideBarNavItemsProps) {
   return (
-    <div>
-      <div className="items-center gap-4 sm:flex">
-        <span
-          className={`"border-sky-200 text-blue-950" } flex h-9 w-9 items-center justify-center rounded-full border bg-sky-200 hover:cursor-pointer`}
-        >
-          {navItem.number}
-        </span>
+    <NavLink to={navItem.path} className="flex items-center gap-4">
+      {({ isActive }) => (
+        <>
+          <span
+            className={`flex h-9 w-9 items-center justify-center rounded-full border font-semibold transition-colors ${
+              isActive
+                ? "border-sky-200 bg-sky-200 text-blue-950"
+                : "border-white bg-transparent text-white"
+            }`}
+          >
+            {navItem.number}
+          </span>
 
-        <div className="hidden sm:block">
-          <p className="text-xs text-gray-400">STEP {navItem.number}</p>
-          <h3 className="text-sm font-bold text-white">{navItem.title}</h3>
-        </div>
-      </div>
-    </div>
+          <div>
+            <p className="text-xs text-gray-400">STEP {navItem.number}</p>
+
+            <h3 className="text-sm font-bold text-white">{navItem.title}</h3>
+          </div>
+        </>
+      )}
+    </NavLink>
   );
 }
