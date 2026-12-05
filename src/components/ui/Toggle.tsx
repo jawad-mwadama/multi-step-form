@@ -5,7 +5,7 @@ interface ToggleProps {
 
 export default function Toggle({ checked, onChange }: ToggleProps) {
   return (
-    <div className="flex items-center justify-center rounded-lg bg-blue-200">
+    <div className="mt-12 flex items-center justify-center rounded-lg bg-blue-200 py-2">
       <span className="font-bold text-blue-950">Monthly</span>
 
       <button
