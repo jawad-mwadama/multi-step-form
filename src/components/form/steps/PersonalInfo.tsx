@@ -2,13 +2,13 @@ import Button from "../../../ui/Button";
 
 export default function PersonalInfo() {
   return (
-    <section className="mx-auto flex h-full w-full max-w-lg flex-col justify-between p-4">
+    <section className="mx-auto flex h-full w-full max-w-lg flex-col justify-between p-2 md:p-4">
       <div>
         <h1 className="py-3 text-2xl font-bold tracking-wide text-blue-950 md:text-3xl">
           Personal info
         </h1>
 
-        <p className="py-4 text-gray-500">
+        <p className="py-2 text-gray-500 md:py-4">
           Please provide your name, email address and phone number.
         </p>
 
