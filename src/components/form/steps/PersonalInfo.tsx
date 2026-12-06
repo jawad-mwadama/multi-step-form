@@ -4,7 +4,7 @@ export default function PersonalInfo() {
   return (
     <section className="mx-auto flex h-full w-full max-w-lg flex-col justify-between p-4">
       <div>
-        <h1 className="py-3 text-3xl font-bold tracking-wide text-blue-950">
+        <h1 className="py-3 text-2xl font-bold tracking-wide text-blue-950 md:text-3xl">
           Personal info
         </h1>
 

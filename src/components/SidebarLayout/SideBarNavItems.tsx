@@ -23,9 +23,13 @@ export default function SideBarNavItems({ navItem }: SideBarNavItemsProps) {
           </span>
 
           <div>
-            <p className="text-xs text-gray-400">STEP {navItem.number}</p>
+            <p className="hidden text-xs text-gray-400 md:block">
+              STEP {navItem.number}
+            </p>
 
-            <h3 className="text-sm font-bold text-white">{navItem.title}</h3>
+            <h3 className="hidden text-sm font-bold text-white md:block">
+              {navItem.title}
+            </h3>
           </div>
         </>
       )}

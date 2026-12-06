@@ -1,5 +1,5 @@
 import desktopSidebarimg from "../../assets/images/bg-sidebar-desktop.svg";
-import mobileSidebarimg from "../../assets/images/bg-sidebar-desktop.svg";
+import mobileSidebarimg from "../../assets/images/bg-sidebar-mobile.svg";
 import SideBarNavItems from "./SideBarNavItems";
 import { formSteps } from "../../data/formSteps";
 
@@ -8,7 +8,7 @@ export default function SideBar() {
     <aside className="relative">
       <picture>
         <source media="(min-width:1024px)" srcSet={desktopSidebarimg} />
-        <source media="(min-width:640px)" srcSet={desktopSidebarimg} />
+        <source media="(min-width:640px)" srcSet={mobileSidebarimg} />
         <source
           media="(min-width:480px)"
           className="w-full"
@@ -23,7 +23,7 @@ export default function SideBar() {
 
       <nav
         aria-label="Form progress"
-        className="absolute top-0 flex flex-col gap-8 p-6"
+        className="absolute top-0 flex flex-row gap-4 p-3 md:flex-col md:gap-8 md:p-6"
       >
         {formSteps.map((step) => (
           <SideBarNavItems key={step.number} navItem={step} />
