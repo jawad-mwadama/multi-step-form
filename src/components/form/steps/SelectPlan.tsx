@@ -1,8 +1,8 @@
 import { useState } from "react";
 
-import Button from "../../ui/Button";
-import Toggle from "../../ui/Toggle";
-import SelectCards from "../../ui/SelectCards";
+import Button from "../../../ui/Button";
+import Toggle from "../../../ui/Toggle";
+import SelectCards from "../../../ui/SelectCards";
 
 import { cards } from "../../../data/data";
 

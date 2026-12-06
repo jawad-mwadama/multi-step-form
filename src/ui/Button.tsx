@@ -1,5 +1,5 @@
 import { useLocation, useNavigate } from "react-router";
-import { formSteps } from "../../data/formSteps";
+import { formSteps } from "../data/formSteps";
 
 export default function Button() {
   const navigate = useNavigate();
