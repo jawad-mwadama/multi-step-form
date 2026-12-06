@@ -1,4 +1,4 @@
-import type { CardItems } from "../../data/data";
+import type { CardItems } from "../data/data";
 
 interface SelectCardProps {
   cardItems: CardItems[];
