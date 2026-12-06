@@ -23,7 +23,7 @@ export default function SideBar() {
 
       <nav
         aria-label="Form progress"
-        className="absolute top-0 flex flex-row gap-4 p-3 md:flex-col md:gap-8 md:p-6"
+        className="absolute top-10 left-1/2 flex w-max -translate-x-1/2 flex-row gap-4 p-3 md:top-0 md:left-0 md:w-auto md:translate-x-0 md:flex-col md:gap-8 md:p-6"
       >
         {formSteps.map((step) => (
           <SideBarNavItems key={step.number} navItem={step} />
