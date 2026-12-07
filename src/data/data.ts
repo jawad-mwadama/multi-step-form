@@ -10,6 +10,12 @@ export interface CardItems {
   yearlyPrice: number;
 }
 
+export interface AddonItems {
+  id: number;
+  addonsCategory: string;
+  addonsDescription: string;
+}
+
 export const cards: CardItems[] = [
   {
     id: 1,
